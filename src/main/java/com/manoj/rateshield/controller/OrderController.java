@@ -55,7 +55,7 @@ public class OrderController {
 	                request.quantity(),
 	                "CREATED");
 
-	        idempotencyService.saveResponse(key, response);
+	        idempotencyService.savedResponse(key, response);
 	        return ResponseEntity.status(HttpStatus.CREATED).body(response);
 	    }
 
